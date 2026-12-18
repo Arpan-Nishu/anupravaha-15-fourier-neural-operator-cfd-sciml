@@ -17,7 +17,7 @@ where $\mathcal{F}$ and $\mathcal{F}^{-1}$ denote two-dimensional Fast Fourier T
 
 ```csv
 modes_kmax,test_r2,test_rel_l2,infer_ms_per_field
-6,0.9999999999999967,5.8084742380973136e-08,0.021127625586814247
+6,0.9999999999999967,5.8084742380973136e-08,0.026052062821690924
 ```
 
 ## Quick Start & Automated Verification
